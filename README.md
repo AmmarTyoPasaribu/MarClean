@@ -25,7 +25,7 @@ Foto, video, dan banyak dokumen punya pratinjau di panel kanan; klik untuk mempe
 
 Bahasa, tema, dan perkenalan singkat tentang keempat status ada di **Pengaturan** (ikon gerigi).
 
-## Apa yang bertambah?
+## Apa yang bertambah disini?
 
 Setiap pindaian mencatat ukuran folder 20 MB ke atas. Mulai pindaian kedua, halaman ini menunjukkan folder mana yang membesar atau mengecil dan file besar mana yang baru. Klik titik di grafik untuk memilih pembandingnya. Maksimal 14 catatan disimpan; hapus lewat Pengaturan.
 
